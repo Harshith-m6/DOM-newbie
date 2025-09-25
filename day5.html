@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Form</title>
+  <link rel="stylesheet" href="./day5.css">
+</head>
+<body>
+
+<div class="container1">
+  <!-- Form Section -->
+  <div id="form">
+    <h2>Personal Details</h2>
+    <fieldset id="userForm">
+        <legend>personal</legend>
+      <label>Name:</label>
+      <input type="text" name="name" required class="inp"> 
+      <br> <br>
+
+      <label>Email:</label>
+      <input type="email" name="email" required>
+      <br> <br>
+
+      <label>Phone:</label>
+      <input type="tel" name="phone" required>
+      <br> <br>
+
+      <label>Gender:</label>
+      <select name="gender" required>
+        <option value="">--Select--</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+      </select>
+      <br> <br>
+
+      <label>Date of Birth:</label>
+      <input type="date" name="dob" required>
+      <br> <br>
+
+      <label>Address:</label>
+      <textarea name="address" rows="3" required></textarea>
+      <br> <br>
+      
+      <button onclick="save()">Submit</button>
+    </fieldset>
+  </div>
+</div>
+<!--  -->
+ <br> <br>
+<div class="container2">
+  <!-- Form Section -->
+  <div id="form">
+    <h2>Contact Details</h2>
+    <fieldset id="userForm">
+        <legend>Contact</legend>
+      <label>Mob:</label>
+      <input type="text" name="name" required> 
+      <br> <br>
+
+      <label>Email:</label>
+      <input type="email" name="email" required>
+      <br> <br>
+
+      <label>Phone:</label>
+      <input type="tel" name="phone" required>
+      <br> <br>
+
+      <label>Gender:</label>
+      <select name="gender" required>
+        <option value="">--Select--</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+      </select>
+      <br> <br>
+
+      <label>Date of Birth:</label>
+      <input type="date" name="dob" required>
+      <br> <br>
+
+      <label>Address:</label>
+      <textarea name="address" rows="3" required></textarea>
+      <br> <br>
+      
+      <button type="submit">Submit</button>
+    </fieldset>
+  </div>
+</div>
+<!-- Details Section -->
+<div id="details">
+    <p class="sec"></p>
+    <p class="sec"></p>
+    <p class="sec"></p>
+    <p class="sec"></p>
+    <p class="sec"></p>
+    <button onclick="dis()" class="hidden">Next </button>
+</div>
+
+<script>
+    // const form = document.getElementById("userForm");
+    // const formDiv = document.getElementById("form");
+    // const detailsDiv = document.getElementById("details"); 
+    function save(){
+        document.getElementsByClassName("container1")[0].style.display="none"
+        let inp1=document.getElementsByClassName("inp")[0].value
+        document.getElementsByClassName("sec")[0].innerText=inp1
+        document.getElementsByClassName("sec")[1]
+        document.getElementsByClassName("sec")[2]
+        document.getElementsByClassName("hidden")[0].style.display="inline"
+    }
+    function dis(){
+        document.getElementsByClassName("container2")[0].style.display="block"
+        document.getElementsByClassName("sec")[0].style.display="none"
+        document.getElementsByClassName("sec")[1].style.display="none"
+        document.getElementsByClassName("sec")[2].style.display="none"
+        document.getElementsByClassName("hidden")[0].style.display="none"
+    }
+</script>
+
+</body>
+</html>

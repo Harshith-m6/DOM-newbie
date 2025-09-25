@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>js2</title>
+</head>
+<body>
+    <h1 id="h1-element"> prajwal </h1>
+    <h2 id="h2-element"> text in h2</h2>
+    <p id="p1">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam sapiente nihil praesentium dolore ipsum velit nesciunt hic dolor, necessitatibus totam dolorem, tenetur, commodi quibusdam voluptates vitae accusantium accusamus? Modi, mollitia!
+    </p>
+    <button onclick="first()">color </button>
+    <script>
+        function first(){
+               document.getElementById("h1-element") // targeting an element by dom selector
+        fe = document.getElementById("h1-element") // storing an element in a variable
+        console.log(fe); // log statement to console
+        fe.style.color = "red"; // applying css to an html element
+        fe.style.backgroundColor = "purple";
+
+        document.getElementById("h2-element");
+        f2 = document.getElementById("h2-element");
+        console.log(f2);
+        f2.style.color= "black";
+        f2.style.backgroundColor ="green";
+
+        f3= document.getElementById("p1");
+        console.log(f3);
+        f3.style.color="bule";
+        f3.style.backgroundColor="maroon";
+        }
+     
+    </script>
+</body>
+</html>

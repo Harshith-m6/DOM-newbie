@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <form action=""> -->
+        
+        <section id="section">
+             <h1>Personal Info</h1>
+            <div>
+                <label for="">First Name</label>
+                <input id="l1" type="text">
+            </div>
+            <br>
+            <div>
+                <label for="">Middle name</label>
+                <input id="l2" type="text">
+            </div>
+            <br>
+            <div>
+                <label for="">Last Name</label>
+                <input id="l3" type="text">
+            </div>
+            <br>
+            <div>
+                <label for="">DOB</label>
+                <input id="l4" type="date">
+            </div>
+            <br>
+            <div>
+                <label for="">Gender</label>
+                <input type="radio">Male
+                <input type="radio">Female
+                <input type="radio">Others
+            </div>
+            <br>
+            <button onclick="fun1()">Save</button>
+            <br>
+             <p id="p1"></p>
+        <p id="p2"></p>
+        <p id="p3"></p>
+        <p id="p4"></p>
+        </section>
+       
+        <section id="section1">
+            <h1>Contact details</h1>
+            <div>
+            <label for="">Phone Number</label>
+            <input id="l5" type="number">
+            </div> 
+            <br>
+            <div>
+                <label for="">Email</label>
+                <input id="l6" type="email">
+            </div>
+            <br>
+            <div>
+                <label for="">Address</label>
+                <input id="l7" type="text" >
+            </div>           
+            <br>
+            <button onclick="fun2()">Save</button>
+            <p id="p5"></p>
+            <p id="p6"></p>
+            <p id="p7"></p>
+
+        </section>
+        <section id="section2">
+            <h1>Education</h1>
+            <div>
+                   <label for="">Student Name</label>
+        <input id="l8" type="text">
+            </div>
+            <br>
+            <div>
+                <label for="">Course Name</label>
+                <select name="Course" id="">
+                    <option value="">JFD</option>
+                    <option value="">AI and DS</option>
+                    <option value="">Gen AI</option>
+                    <option value="">Prompt engg</option>
+                </select>
+            </div>
+            <br>
+            <div>
+                <label for="">Department Name</label>
+                <select name="" id="">
+                    <option value="">CSE</option>
+                    <option value="">ISE</option>
+                    <option value="">AIML</option>
+                    <option value="">AIDS</option>
+                </select>
+            </div>
+            <br>
+            <div>
+                <label for="">Year of Pass</label>
+                <select name="" id="">
+                    <option value="">2022</option>
+                    <option value="">2023</option>
+                    <option value="">2024</option>
+                    <option value="">2025</option>
+                </select>
+            </div>
+            <br>
+          <div>
+                <button onclick="fun3()">Save</button>
+                
+            </div>
+            <p id="p8"></p>
+        </section>
+        <section id="section3">
+            <h1>Experience</h1>
+              <div>
+                <label for="">Currently Working?</label>
+                <input type="radio">yes
+                <input type="radio">no
+            </div>
+            <br>
+            <div>
+                <label for="">Current Company Name</label>
+                <input id="l9" type="text">
+
+            </div>
+            <br>
+            <div>
+                <label for="">Previous Company Name</label>
+                <input id="l10" type="text">
+            </div>
+            <br>
+            <button onclick="fun4()" >Save</button>
+            <p id="p9"></p>
+            <p id="p10"></p>
+        </section>
+        <style>
+            #section{
+                border: 1px black solid;
+                height: 30%;
+                width: 30%;
+                padding: 5px;
+                background: whitesmoke;
+            }
+            #section1{
+                 border: 1px black solid;
+                height: 30%;
+                width: 30%;
+                padding: 5px;
+                background: seashell;
+            }
+            #section2{
+                 border: 1px black solid;
+                height: 30%;
+                width: 30%;
+                padding: 5px;
+                background: burlywood;
+            }
+            #section3{
+                  border: 1px black solid;
+                height: 30%;
+                width: 30%;
+                padding: 5px;
+                background: wheat;
+            }
+        </style>
+
+        <section id="main2">
+            <script>
+            function fun1(){
+                ele1 = document.getElementById("l1").value;
+                pa1=document.getElementById("p1");
+                console.log(pa1);
+                pa1.innerText=ele1;
+                // pa1.innerText="harshith";
+                console.log(ele1);
+
+                ele2 = document.getElementById("l2").value;
+                pa2=document.getElementById("p2");
+                console.log(pa2);
+                pa2.innerText=ele2;
+                console.log(ele2);
+
+                ele3 = document.getElementById("l3").value;
+                pa3=document.getElementById("p3");
+                console.log(pa3);
+                pa3.innerText=ele3;
+                console.log(ele3);
+
+                ele4 = document.getElementById("l4").value;
+                pa4=document.getElementById("p4");
+                console.log(pa4);
+                pa4.innerText=ele4;
+                console.log(ele4); 
+            }
+                function fun2(){
+                    ele5= document.getElementById("l5").value;
+                    pa5 = document.getElementById("p5");
+                    pa5.innerText=ele5;
+                    console.log(ele5);
+                    console.log(pa5);
+                    
+                    ele6=document.getElementById("l6").value;
+                    pa6 = document.getElementById("p6");
+                    pa6.innerText=ele6;
+                    console.log(ele6);
+                    console.log(pa6);
+
+                    ele7 = document.getElementById("l7").value;
+                    pa7= document.getElementById("p7");
+                    pa7.innerText=ele7;
+                    console.log(ele7);
+                    console.log(pa7);
+                }
+                function fun3(){
+                    ele8=document.getElementById("l8").value;
+                    pa8 = document.getElementById("p8");
+                    pa8.innerText=ele8;
+                }
+                function fun4(){
+                    ele9 = document.getElementById("l9").value;
+                    pa9 = document.getElementById("p9");
+                    pa9.innerText=ele9;
+
+                    ele10 = document.getElementById("l10").value;
+                    pa10 = document.getElementById("p10");
+                    pa10=innerText=ele10;
+                }
+        </script>
+        </section>
+    <!-- </form> -->
+</body>
+</html>

@@ -1,0 +1,47 @@
+variables are the containers to store the data (values) different datas
+variables are the memory locations (address-variable name)
+age = 24
+24
+age = 1
+1
+null - empty
+undefined - dont know what is present
+variable names should be meaningfull
+JS is a dynamically typed language - at runtime interpretor get to know the type of the variable and data
+variables - case sensitive , no space and special characters ($ , _) allowed
+first_name , $name ,, reseverd cant be variables.
+//console.log(console) - not possible console.log(Console) possible
+camel case - will convenient ,, Pascal case should not used for variable naming
+var (can be re declared and globale),let(cant be reinitialize and belongs to the block),const(cant be re-declared belongs to bloack) shd be used before the variables
+ES6-2015=> let and const introduced (var used before 2015)
+let can be re intialized and cant be redeclared
+and const = cant be redeclared and cant be redeclared,, 
+
+
+DataTypes
+    primitive and non primitive(objects)
+
+primitive(7)
+    number
+    String 
+    boolean
+    null // absence of an objects
+    BigInt
+    symbol
+
+objects
+    collection of different  variables  --datas in key-value pair
+    name:"harshith"
+
+   const student{
+    name:"harshith"
+    age:"23"
+
+   } 
+
+   to access the value
+        obj.key
+        obj["key"]  //shd maintain double quotes
+          
+
+in const object key can be updated

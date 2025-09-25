@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operator</title>
+</head>
+
+<body>
+    <div>
+        <label for="">First operand</label>
+        <input id="ele1" type="number">
+    </div>
+    <br>
+    <div>
+        <label for="">operator</label>
+        <input id="ele3" type="text">
+    </div>
+    <br>
+    <div>
+        <label for="">Second operand</label>
+        <input id="ele2" type="number">
+    </div>
+    <br>
+
+    <div>
+        <button onclick="fun()"> Calculator</button>
+        <p id="op"></p>
+    </div>
+
+
+    <script>
+        tar1 = (document.getElementById("ele1"))
+        console.log(tar1);
+
+        tar2 = (document.getElementById("ele2"))
+        tarr3 = document.getElementById("ele3")
+        //   console.log(result);
+        result = document.getElementById("op")
+        console.log(tar1);
+        console.log(tar2);
+        console.log(tar3);
+
+        function fun() {
+            tar3 = tarr3.value
+            if (tar3 == "+") {
+                add()
+            }
+            else if (tar3 == "-") {
+                sub();
+            }
+            else if (tar3 == "/") {
+                div();
+            } else if (tar3 == "*") {
+                mul();
+            }
+            else {
+                rem();
+            }
+            result.innerText = res;
+
+        }
+        function add() {
+            res = parseInt(tar1.value) + parseInt(tar2.value);
+            console.log(res);
+            // result.innerText=res;
+            return res;
+
+
+        }
+        function sub() {
+            res = parseInt(tar1.value) - parseInt(tar2.value); 
+            return res;
+        }
+
+        function div() {
+            res = parseInt(tar1.value) / parseInt(tar2.value);
+            return res;
+        }
+        function mul() {
+             res = parseInt(tar1.value) * parseInt(tar2.value);
+            return res;
+        }
+
+        function rem() {
+         res = parseInt(tar1.value) % parseInt(tar2.value); 
+            return res;
+        }
+
+
+    </script>
+</body>
+
+</html>

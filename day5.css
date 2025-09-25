@@ -1,0 +1,17 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+.container1{
+    background-color: rgb(211, 134, 86);
+}
+#details{
+    background-color: rgb(95, 81, 174);
+    /* height: 30vh; */
+}
+.container2{
+    display: none;
+}
+.hidden{
+    display: none;
+}

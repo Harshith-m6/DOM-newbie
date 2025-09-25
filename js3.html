@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>color</title>
+</head>
+<body>
+    <h1 id="h1">Welcome to my page</h1>
+    <button onclick="fun1()">change color</button>
+    <h2 id="h2"> Lorem ipsum dolor sit, amet consectetur adipisicing elit. Et, aliquid. </h2>
+    <button onclick="fun2()">change color</button>
+    <p id="p1"> Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus sed similique cupiditate impedit quam quo dolorum iusto quisquam, illo unde asperiores odit incidunt a, molestiae harum eum eligendi accusamus et recusandae molestias quas omnis nesciunt earum! Eum modi nostrum omnis animi, laborum delectus quod aliquid doloribus error. Esse ducimus sapiente facilis mollitia, ex modi atque earum quas, autem error iure!</p>
+    <button onclick="fun3()"> change color</button>
+    <script>
+        function fun1(){
+               fa= document.getElementById("h1");
+        fa.style.color = "blue"
+        fa.style.backgroundColor="wheat"
+        console.log(fa);
+        document.write(fa)
+        }
+     
+
+       function fun2(){
+         fb= document.getElementById("h2");
+        fb.style.color = "red"
+        fb.style.backgroundColor="yellow"
+        console.log(fb);
+        document.write(fb)
+       }
+
+       function fun3(){
+             fc= document.getElementById("p1");
+        fc.style.color = "green"
+        fc.style.backgroundColor="orange"
+        console.log(fc);
+        document.write(fc)
+       }
+
+   
+        
+    </script>
+</body>
+</html>
