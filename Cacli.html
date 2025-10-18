@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cacli</title>
+</head>
+
+<body>
+    <!-- text content this written bw open tag and closed tag -->
+     <h1>Calculator  </h1>
+    <div>
+        <p style="background-color: blanchedalmond; height: 50px;"></p>
+    </div>
+    <div>
+        <input type="text" value="1" name="" id="" readonly>
+        <input type="text" value="2" name="" id="" readonly>
+        <input type="text" value="3" name="" id="" readonly>
+        <input type="text" value="+" name="" id="" readonly>
+    </div>
+    <div>
+        <input type="text" value="4" name="" id="" readonly>
+        <input type="text" value="5" name="" id="" readonly>
+        <input type="text" value="6" name="" id="" readonly>
+        <input type="text" value="-" name="" id="" readonly>
+    </div>
+    <div>
+        <input type="text" value="7" name="" id="" readonly>
+        <input type="text" value="8" name="" id="" readonly>
+        <input type="text" value="9" name="" id="" readonly>
+        <input type="text" value="/" name="" id="" readonly>
+    </div>
+    <div>
+        <!-- onclick is the inline event handler -->
+        <input type="text" value="*" name="" id="" readonly>
+        <input type="text" value="0" name="" id="" readonly>
+        <input type="text" value="C" name="" id="" readonly>
+        <input type="text" value="=" name="" id="" readonly>
+    </div>
+
+    <script>
+        let output = document.getElementsByTagName("p")[0]
+        // let output = document.querySelector("p") -> to select a single tag
+        let inp = document.getElementsByTagName("input")
+
+        // output.innerText=inp[9].value;
+        // console.log(inp[0]);
+        //arrow function or ananymous function will be used
+
+        let inputHandler = function(){
+            // = assignment opertor replaces so += is used
+            output.innerText += inp[0].value;
+        }
+
+        inp[0].addEventListener("click", inputHandler);
+        inp[1].addEventListener("click", ()=>{output.innerText += inp[1].value; })
+        inp[2].addEventListener("click", ()=>{output.innerText += inp[2].value; })
+        inp[3].addEventListener("click" , ()=> {output.innerText += inp[3].value})
+
+        let inputh2 = function(){
+            output.innerText += inp[4].value;
+        }
+
+        inp[4].addEventListener("click" , inputh2)
+
+        let inph5 = function(){
+            output.innerText += inp[5].value;
+        }
+
+        inp[5].addEventListener("click" , inph5)
+
+        let inp6 = function(){
+            output.innerText +=inp[6].value
+        }
+
+        inp[6].addEventListener("click" , inp6);
+
+        let inp7 = function(){
+            output.innerText += inp[7].value
+        }
+
+        inp[7].addEventListener("click" , inp7)
+
+        let inp8 = function(){
+            output.innerText += inp[8].value
+        }
+
+        inp[8].addEventListener("click" , inp8)
+
+        let inp9 = ()=>{
+            output.innerText += inp[9].value
+        }
+
+        inp[9].addEventListener("click" , inp9)
+
+
+        let inp10 = ()=>{
+            output.innerText += inp[10].value
+        }
+
+        inp[10].addEventListener("click" , inp10)
+
+        inp[11].addEventListener("click" , ()=>{ output.innerText += inp[11].value})
+
+        inp[12].addEventListener("click" , function(){ output.innerText += inp[12].value})
+
+        inp[13].addEventListener("click" , function(){
+            output.innerText += inp[13].value
+        })
+
+        
+
+
+
+
+        inp[14].addEventListener("click", ()=>{output.innerText=" " })
+        // inp[15].addEventListener("click" , ()=>{output.innerText=""})
+        inp[15].addEventListener("click", ()=>{  let result = output.textContent
+            console.log(result);
+            // console.log(document.getElementsByTagName("h1")[0].textContent);
+            output.innerText= eval(result);
+            
+            
+        })
+        
+        
+        
+        
+    </script>
+    <!--  getElementsByTagName targets collections of elements that are named by the specific tag
+    so we should use indexing for targeting the particular element in that order
+     ie   ; let inp1 = document.getElementsByTagName("input")[0] 
+     for targeting elements by index require more lines to target
+     document.querySelector()  to target a single element-->
+</body>
+
+</html>

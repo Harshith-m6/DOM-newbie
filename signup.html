@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up page</title>
+</head>
+<body>
+    <fieldset>
+        <label for="">First name:</label>
+        <input type="text" id="" name="" placeholder="Harshith">
+        <br> <br>
+        <label for="">Last name:</label>
+        <input type="text" id="" name="" placeholder="Kumar">
+        <br> <br>
+        <label for="">User name:</label>
+        <input type="text" id="" name="" placeholder="eg: @Harshith">
+        <br> <br>
+        <label for="">Password:</label>
+        <input type="text" id="" name="" placeholder="combination letters numbers and special characters">
+        <br> <br>
+        <button>Create Account</button>
+        <br> <br>
+        
+         <section>
+        <h1>Output</h1>
+        <p>First Name you entered is : <span></span></p>
+        <p>Last Name you Entered is : <span></span> </p>
+        <p>User Name you Entered is : <span></span></p>
+        <p>Password you Entered is : <span></span></p>
+
+        </section>
+
+        <p>if already have an account click here to redirect <a href="login.html">click here to login</a></p>
+        <p>Account created successfully <a href="login.html"><button>login</button></a></p>
+    </fieldset>
+    <script>
+        // let firstName = document.getElementsByTagName("input")[0]
+        // let lastName = document.getElementsByTagName("input")[1]
+        // let userName = document.getElementsByTagName("input")[2]
+        // let password = document.getElementsByTagName("input")[3]
+
+        // let output = document.getElementsByTagName("section")[0]
+        // let final = document.getElementsByTagName("h2")[0]
+
+
+        //internal event handler
+        let btn0 = document.getElementsByTagName("button")[0]
+        btn0.onclick = () =>{
+            output.style.display = "block"
+            fn = firstName.value
+            ln = lastName.value
+            un = userName.value
+            pwd = password.value
+
+            document.getElementsByTagName("span")[0].innerText = fn
+            document.getElementsByTagName("span")[1].innerText = ln 
+            document.getElementsByTagName("span")[2].innerText = un
+            document.getElementsByTagName("span")[3].innerText = pwd
+
+            //store values in local Storage
+            localStorage.setItem("firstName" , fn)
+            localStorage.setItem("lastName" , ln)
+            localStorage.setItem("userName" , un)
+            localStorage.setItem("password",pwd)
+            alert("Your data is successfully stored in our DB")
+            document.getElementsByTagName("fieldset")[0].style.display="none"
+        }
+
+        //internal eventHandler
+        let btn1 = document.getElementsByTagName("button")[1]
+        btn1.onclick = () => {
+            output.style.display="none"
+            final.style.display="block"
+        }
+    </script>
+   
+</body>
+</html>
